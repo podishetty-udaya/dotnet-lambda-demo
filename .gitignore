@@ -1,0 +1,16 @@
+@'
+**/bin/
+**/obj/
+**/cdk.out/
+artifacts/publish/
+**/TestResults/
+.vs/
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+'@ 
